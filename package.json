@@ -1,0 +1,27 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.33.3",
+    "@monaco-editor/react": "^4.7.0",
+    "next": "15.5.4",
+    "react": "19.1.0",
+    "react-apexcharts": "^1.4.3",
+    "react-dom": "19.1.0",
+    "react-hook-form": "^7.64.0",
+    "react-hot-toast": "^2.6.0",
+    "react-loading-skeleton": "^3.5.0",
+    "react-markdown": "^10.1.0",
+    "react-share": "^5.2.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4"
+  }
+}
